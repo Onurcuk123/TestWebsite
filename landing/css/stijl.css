@@ -1,0 +1,77 @@
+/* stijl.css - labo 3, landing (reset.css is linked before this file) */
+/* === your rules === */
+
+
+.banner {
+    background-color: #c8b8ff;
+    padding: 20px;
+    text-align: center;
+
+}
+.banner a {
+    color: #5551ff;
+}
+
+ul {
+    /* border: 1px solid black; */
+
+    margin-top: 25px;
+    margin-bottom: 25px;
+    gap: 40px;
+    list-style-type: none;
+
+    font-family: arial, helvetica, sans-serif;
+}
+ul li {display: inline-block;}
+
+header {text-align: right;} 
+
+ul li a {
+    /* border: 1px solid black; */
+    color: black;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+main {
+    border: 1px solid black;
+    background-color: #779cee;
+    font-family: arial, helvetica, sans-serif;
+    padding-top: 20px;
+    height: 80%;
+    display: flex;
+    align-items: flex-start;
+    flex: 1;
+}
+
+
+.bovenkop {
+    border: 1px solid black;
+    font-size: 1.7rem;
+    margin: 5rem 0 5px 100px;
+}
+
+main h1 {
+    border: 1px solid red;
+    font-size: 3.5rem;
+    margin: 5px 4rem 20px 100px;
+}
+
+main p {
+    border: 1px solid green;
+    font-size: 1.4rem;
+    margin: 5px 8rem 20px 100px;
+}
+main a {
+    margin: 20px 1.2rem 20px 100px;
+    padding: 10px 30px 10px 30px;
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    background-color: black;
+    border-radius: 10px;
+}
+
+main article {width: 50%;}
+main img {width: 70%;}
+.afbeelding {width: 50%;}
